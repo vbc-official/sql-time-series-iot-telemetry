@@ -1,0 +1,17 @@
+{
+  "name": "sql-time-series-iot-telemetry",
+  "displayName": "Storing and Querying High-Volume Time-Series and Telemetry Data (Lưu trữ và Truy vấn Dữ liệu Time-Series và Telemetry Dung lượng Lớn)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sql-time-series-iot-telemetry",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Storing and Querying High-Volume Time-Series and Telemetry Data | Lưu trữ và Truy vấn Dữ liệu Time-Series và Telemetry Dung lượng Lớn - Thiết kế schema time-series mở rộng cao bằng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sql-time-series-iot-telemetry (Lưu trữ và Truy vấn Dữ liệu Time-Series và Telemetry Dung lượng Lớn) to my current task",
+    "Validate inputs and checklist for sql-time-series-iot-telemetry"
+  ]
+}
